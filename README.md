@@ -1,4 +1,4 @@
-# Web Compiler
+# Web Compiler Pro Max
 
 Web Compiler Pro Max adalah editor dan compiler berbasis web untuk menjalankan serta mengelola beberapa bahasa pemrograman dari satu halaman.
 
